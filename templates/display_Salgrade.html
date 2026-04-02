@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>Salgrade Table</h1>
+
+        <table border="2px">
+            <tbody>
+                <tr>
+                    <th>grade</th>
+                    <th>low_sal</th>
+                    <th>high_sal</th>
+                </tr>
+                {% for SGO in QSLSGO %}
+                    <tr>
+                        <td>{{SGO.grade}}</td>
+                        <td>{{SGO.low_sal}}</td>
+                        <td>{{SGO.high_sal}}</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </center>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>Dept Table</h1>
+
+        <table border="2px">
+            <tbody>
+                <tr>
+                    <th>deptno</th>
+                    <th>dname</th>
+                    <th>loc</th>
+                </tr>
+                {% for DO in QSLDO %}
+                <tr>
+                    <td>{{DO.deptno}}</td>
+                    <td>{{DO.dname}}</td>
+                    <td>{{DO.loc}}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </center>
+</body>
+</html>
